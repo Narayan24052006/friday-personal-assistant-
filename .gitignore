@@ -1,0 +1,22 @@
+# Security (NEVER UPLOAD THESE)
+.env
+*.key
+secrets.toml
+
+# Python Virtual Environments
+friday_env/
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Audio temporary files
+temp_command.wav
+
+# IDE / OS system files
+.DS_Store
+.vscode/
+.idea/
