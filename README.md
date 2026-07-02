@@ -36,3 +36,24 @@ FRIDAY is an advanced, open-source AI assistant designed exclusively for macOS. 
 ```bash
 git clone [https://github.com/Narayan24052006/friday-personal-assistant-.git](https://github.com/Narayan24052006/friday-personal-assistant-.git)
 cd friday-personal-assistant-
+
+2. Create and activate a virtual environment
+
+Bash
+python3 -m venv friday_env
+source friday_env/bin/activate
+3. Install dependencies
+
+Bash
+pip install -r requirements.txt
+4. Configure API Keys
+Create a .env file in the root directory and add your API keys:
+
+Code snippet
+GROQ_API_KEY=your_groq_api_key_here
+GEMINI_API_KEY=your_gemini_api_key_here
+5. Boot the System
+Launch the visual interface and background engines:
+
+Bash
+python3 ui.py
